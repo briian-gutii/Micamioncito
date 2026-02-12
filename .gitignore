@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+client/node_modules/
+
+# Entorno virtual Python
+server/venv/
+__pycache__/
+*.pyc
+
+# Variables de entorno
+.env
+server/.env
+
+*.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
